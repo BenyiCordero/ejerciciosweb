@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 5</title>
+</head>
+<body>
+    <button id="clicBtn">Haz clic</button>
+    <p id="contador">Número de clics: 0</p>
+
+    <script>
+        const boton = document.getElementById('clicBtn');
+        const contador = document.getElementById('contador');
+        let total = 0;
+
+        boton.addEventListener('click', function() {
+            total++;
+            contador.innerText = 'Número de clics: ' + total;
+        });
+    </script>
+</body>
+</html>

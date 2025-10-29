@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 3</title>
+</head>
+<body>
+    <img id="imagen" src="assets/imagen.png" alt="IMAGEN">
+    <button id="toggleBtn">Mostrar/Ocultar imagen</button>
+
+    <script>
+        const boton = document.querySelector('#toggleBtn');
+        const imagen = document.querySelector('#imagen');
+
+        boton.addEventListener('click', function() {
+            if (imagen.style.display === 'none') {
+                imagen.style.display = 'block';
+            } else {
+                imagen.style.display = 'none';
+            }
+        });
+    </script>
+</body>
+</html>

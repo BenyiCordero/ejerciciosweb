@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 4</title>
+</head>
+<body>
+    <section>Sección 1</section>
+    <section>Sección 2</section>
+    <section>Sección 3</section>
+    <button id="fondoBtn">Cambiar fondo</button>
+
+    <script>
+        const boton = document.getElementById('fondoBtn');
+
+        boton.addEventListener('click', function() {
+            const secciones = document.querySelectorAll('section');
+            secciones.forEach(function(seccion) {
+                seccion.style.backgroundColor = 'lightgreen';
+            });
+        });
+    </script>
+</body>
+</html>
